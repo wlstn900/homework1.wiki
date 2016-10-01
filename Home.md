@@ -28,13 +28,13 @@
 ---
 1.5 로그인 화면이 나타나게되고 아이디와 비밀번호를 입력한다. 
 
-![![](https://github.com/wlstn900/homework1/blob/master/image/loginForm.PNG)  
+![](https://github.com/wlstn900/homework1/blob/master/image/loginForm.PNG)  
 ---
 1.6 등록된 사용자이고 비밀번호가 일치할경우 로그인에 성공하게된다.
 
-![![](https://github.com/wlstn900/homework1/blob/master/image/loginSuccess.PNG)  
+![](https://github.com/wlstn900/homework1/blob/master/image/loginSuccess.PNG)  
 ---
 1.7 만일 비밀번호를 틀리게 입력하였거나 등록된 사용자가 아닐경우 로그인에 실패하게된다.  
 
-![![](https://github.com/wlstn900/homework1/blob/master/image/loginFail_unregisterID.PNG)
+![](https://github.com/wlstn900/homework1/blob/master/image/loginFail_unregisterID.PNG)
 ---
