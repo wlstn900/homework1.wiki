@@ -38,3 +38,6 @@
 
 ![](https://github.com/wlstn900/homework1/blob/master/image/loginFail_unregisterID.PNG)
 ---
+##2. 동작 순서에 따라서 실행되는 코드설명
+
+2.1 홈페이지에 접속한다 => 맨처음 index.jsp파일이 실행되어 로그인화면
