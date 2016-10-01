@@ -45,8 +45,9 @@ loginForm.jsp에서 입력양식에 따라 아이디와 비밀번호를 입력�
 ![](https://github.com/wlstn900/homework1/blob/master/image/loginForm.PNG)  
 ---
 **2.6 등록된 사용자이고 비밀번호가 일치할경우 로그인에 성공하게된다. :**  
-DoLogin.java 에서 이 아이디와 비밀번호를 받아서 이 아이디가 해시맵에 저장되어있던 ID 인지 또한 비밀번호는 맞는지  
-확인 할 수 있도록 CustomerService객체의 login(String id,String password) 메소드를 통해 검사하고  
+DoLogin.java 에서 이 아이디와 비밀번호를 받아서 이 아이디가 해시맵에 저장되어있던 Customer객체들 중  
+일치하는 객체의 ID가 있는지 또한 비밀번호는 맞는지 확인 할 수 있도록  
+CustomerService객체의 login(String id,String password) 메소드를 통해 검사하고  
 그러한 Customer 객체가 있다면 Customer 객체를 DoLogin.java로 리턴해서 보내주고 없다면 null 값을 리턴해 보내준다.  
 DoLogin.java에서는 이 결과값에 따라서  loginSuccess.jsp 또는 loginFail.jsp로 이동 할 수 있게 한다.    
 ![](https://github.com/wlstn900/homework1/blob/master/image/loginSuccess.PNG)  
